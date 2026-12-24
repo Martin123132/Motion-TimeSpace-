@@ -2,14 +2,11 @@
 
 ## Main Public Entry Points
 
-- [November 26 status](docs/status/STATUS-2026-11-26.md) and [dated results and evidence catalogue](research-programme/updates/20261126/README.md) cover the latest release. Use the catalogue links or the Git verifier rather than a large folder preview.
-
-- `README.md` gives the public overview.
-- `CLAIM_CEILING.md` states the current claim boundary.
-- `docs/status/STATUS-2026-09-21.md` gives the current status snapshot.
-- `docs/status/PUBLICATION-NOTES-2026-09-21.md` records the exact current update scope and omissions.
-- `research-programme/updates/20260921/MANIFEST.csv` maps all latest sealed source paths, including explicit local-only raw arrays.
-- `research-programme/updates/20260921/README.md` links the latest action/current derivations and bounded catalogue.
+- [December 24 status](docs/status/STATUS-2026-12-24.md) covers redshift drift, wave energy and gravity. The [dated evidence catalogue](research-programme/updates/20261224/README.md) includes the verification procedure.
+- [Clock report through Stage 300](research-programme/updates/20261224/clock/REPORT.md) separates frozen predictions from diagnostic substitutions.
+- [November 26 status](docs/status/STATUS-2026-11-26.md) and [evidence catalogue](research-programme/updates/20261126/README.md) preserve the preceding release.
+- [Public overview](README.md) and [claim boundaries](CLAIM_CEILING.md).
+- [September 21 status](docs/status/STATUS-2026-09-21.md), [publication notes](docs/status/PUBLICATION-NOTES-2026-09-21.md), [manifest](research-programme/updates/20260921/MANIFEST.csv) and [catalogue](research-programme/updates/20260921/README.md).
 - `research-programme/catalogue/README.md` provides bounded direct-link indexes when GitHub caps large folder listings.
 - `docs/theory-gates/LOCAL-GR-NEWTON-GATES.md` gives the main route from MTS toward GR/Newton.
 
@@ -23,7 +20,7 @@
 - `research-programme/scripts/` contains the scripts used to generate many checkpoint artifacts.
 - `research-programme/source-intake/mts_residuals/` contains compact CSV/register artifacts used by the residual and theorem-gate workflow.
 
-## Current Derivation Thread
+## September 2026 Derivation Thread
 
 The 2026-09-21 dated update advances the retained finite action through
 localized energy balance, independent Ward-source prediction, moving-source

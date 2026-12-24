@@ -1,0 +1,12 @@
+# Predicting the other half of the collision work
+
+This is a follow-up prompted by the sector split. Freeze the following test before reading its target collision columns. In the retained first-order momentum convention put s=V_g−4 V_b/3, R=e_b/e_g and opacity=κ. The linear drag operator conserves V_g+R V_b and damps s at rate κ(1+4/(3R)). Solving those two equations gives the collision-only velocities V_b′=κs/R, V_g′=−κs. Background coefficients, first-order potential φ, density variables and the geometry of the bilinear Fourier projection are held fixed when taking a *collision* derivative. This is not the full time derivative.
+
+Two terms already in the physical, quadratic material stress are
+
+    E_kin = (e_b/2) grad(V_b,V_b)
+    J_vel = e_b dv(D_b+3φ,V_b) + 3 e_g dv(φ,V_g).
+
+The first coefficient is one half, not one: the negative half in the stored baryon trace must be added to the positive unit coefficient in its kinetic energy. The second includes the photon momentum conversion as well as the baryon current. Differentiate these physical products along the drag direction. The result is E_kin′|drag=e_g κ grad(V_b,s) and J_vel′|drag=e_g κ dv(D_b,s); the two metric × slip terms cancel. From the native source definitions collision_heat=grad(V_b,s) and collision_b−collision_ph=−dv(D_b,s). Hence the density/current forcing of the explicit collision rows is exactly opposed by the collision derivative of *already retained* stress. The factors of 1/2 and β in the gravitational constraint multiply both sides. Do not add either counterterm to the physical evolution.
+
+Test: independently construct velocities and drag directions from the saved native matched histories, for every supplied external projection. Use symmetric displacements in velocity at two step sizes; the centred difference of a quadratic polynomial is its exact directional derivative in exact arithmetic. Freeze both predictions before opening the old collision-source table. Score energy and current separately over 89.65–90.4, normalized by the peak magnitude of the corresponding explicit source, not the whole force. Check the opposite sign and diagnostic omissions (omit the trace correction or the photon momentum conversion). Identity is conditional on this retained drag operator and material convention; no claim regarding the other quadratic sources. No photon correction should be subtracted from observed or simulated spectra on this basis.

@@ -1,0 +1,10 @@
+# Order of the two gravity operations: finite seventh intervals
+
+On phase θ increasing in conformal time, τ(θ)=η, take A x = (1/π)∫_{θ−π}^θ x(v)dv, B=A−I. Both ends move. Use the previously fixed windows [192,224] and [448,480], [0,32] as sensitivity control, p16 and p32, both MTS source meshes, actual cold on its own matched phase clock. Original scale N=∫|Mheavy|dη; threshold |R|/N≤0.005. The stages are conditional numerical physics on saved histories. No fit, evolution, promotion, or publication.
+
+For x=(u−e/2,j,s,f), normalized by the saved density ruler r, and K=k², d=D/r, define c=(1/d,−3H/(2Kd),0,0), w=Hc+(0,−r/(2K),Hr/K,−r). The instantaneous constraint residual is (cx)′+wx. For interval [a,b], building from averaged sources gives S=[c Bx]_a^b+∫w Bx dt. Averaging the complete instantaneous expressions gives I=∫B[(cx)′+wx] dt. Both remove the same unaveraged history. Positive sign below is I−S, not a tunable counterterm:
+1. endpoint coefficient change: [A((c_v−c_t)x_v)]_a^b;
+2. work coefficient change: ∫A((w_v−w_t)x_v)dt;
+3. phase-derivative change: ∫(A[(cx)′]−(A[cx])′)dt. Writing P=cx and l=θ−π, the inner difference equals A[(τ″/τ′²)(P_v−P_l)]. This follows by integration by parts. It vanishes for a uniform phase clock; omitting it when the clock is changing is not the same test.
+
+Freeze these three complex contributions before combining with the last stage's budgets. Compare to a direct calculation of I and S using the two moving endpoints and independently integrating the derivative, not just the three-term sum. Report variations with phase quadrature and outer integration. Distinguish (i) the current MTS/cold source prescription, with previously induced ordinary response unchanged, from (ii) an all-species control using the original saved total physical metric and, where covered, the eleven saved source groups. Averaging the equations on a prescribed trajectory cannot by itself prove closure of the effective theory. Do not add an all-species control to an incident-source residual. No heavy occupation on cold. Check the original denominator and phase clocks before interpreting absolute percentages.

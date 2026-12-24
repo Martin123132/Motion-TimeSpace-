@@ -1,0 +1,9 @@
+# Does the predicted change evolve on one metric?
+For the actual incoming wave representation use an explicitly conditional rule: replace its specific heavy energy and current by the uniform trailing phase means, leave the other states and U, Fq fixed, and do not move the event. This is not a new production rule. Test at the switch from the left; no splicing in a free metric jump. The rate, not just the energy, can falsify this candidate. The established weak-field/cold baseline has no heavy-wave moment to change.
+
+Let c=rho/(2D_o), P=c[e-Ae+beta(j-Aj)], the change in Phi imposed by the energy constraint. Differentiating this expression using the pressure-free C' law and the moving lower phase endpoint gives
+    P' = (-alpha-D_o'/D_o)P
+       + c{C' - beta' Aj - (omega/pi)[e_s-e_left + beta_s(j_s-j_left)]}.
+The momentum equation instead requires Delta G_M=rho(Aj-j_s)/(2K). Test P'+H(P+Delta slip) against this complex number. Freeze two explicit shear conventions: keep the incoming shear unchanged, or also replace the heavy specific shear by its phase mean so Delta slip=rho[A(sh/rho)-sh_s/rho]/K. This is a prescribed-stress first response only: it does not silently update the light fields or add source work.
+
+Check P' independently by differentiating earlier rolling P values from the saved incoming field with nested, one-sided stencils and independently inverted phase endpoints. Score both identity errors and the two actual momentum-consistency discrepancies against the magnitude of Delta G_M. Report the necessary other metric/momentum driving if the test fails. Do not adjust a shear coefficient or feed either candidate to photons. The previous cross-junction calculation also contains a small ordinary-sector re-encoding which is deliberately not part of this within-prefix rolling test.

@@ -6,20 +6,13 @@ This repository is not presented as a completed theory of physics. It is a publi
 
 ## Current Status
 
-**Latest verified-work release: November 26, 2026.** Read the
-[results and their limits](docs/status/STATUS-2026-11-26.md) or
-[browse the dated evidence](research-programme/updates/20261126/README.md).
-A fixed Galactic preparation misses a Cepheid force-shape test, and opposite
-flows are hard to distinguish in a Palomar 5 forecast. In cosmology, the
-retained wave passes a first-order gravity check across 782 modes; a second-order
-photon comparison still misses its 0.5% target. The discrepancy is now
-predictable from the supplied forcing in the tested window. The
-[November 19 release](research-programme/updates/20261119/README.md) and the earlier
-framework remain available.
+**24 December 2026 · [Results and limits](docs/status/STATUS-2026-12-24.md) · [46 main research stages](research-programme/updates/20261224/README.md) · [Wave-clock report](research-programme/updates/20261224/clock/REPORT.md)**
 
-The following five-layer description records the retained parent framework;
-the November status distinguishes that selected branch from the newer
-conditional condensate, kinetic-response and GR/Newton calculations.
+What measurement could distinguish the retained MTS expansion model from flat ΛCDM? At redshift 0.5 their fitted curves predict a difference of **0.370 cm/s over ten years** at a common H₀ of 70 km/s/Mpc. Their 95% training ranges overlap. This is a forecast, not a detection.
+
+The new simulation checks include a wave-energy forecast that beat both controls, two subsequent gravity windows that missed the 0.5% criterion, and a clock forecast that passed all 60 phase increments and totals but only 12 of 36 changes between increments. The [evidence catalogue](research-programme/updates/20261224/README.md) includes instructions for recomputing selected main results.
+
+The [November 26 status](docs/status/STATUS-2026-11-26.md) covers the earlier Galactic tests and the photon discrepancy. The five-layer description below records the retained parent framework. The separate clock investigation does not replace it.
 
 The project now has five connected layers:
 
@@ -60,9 +53,9 @@ The strongest honest claim is:
 - `CLAIM_CEILING.md` - the current claim boundary.
 - `docs/status/STATUS-2026-08-29.md` - historical status snapshot from the previous upload.
 - `docs/status/PUBLICATION-NOTES-2026-08-29.md` - historical scope, integrity checks, and exclusions from the previous upload.
-- `docs/status/STATUS-2026-11-07.md` - latest reader-facing WIP status.
-- `docs/status/PUBLICATION-NOTES-2026-11-07.md` - latest update scope and explicit omissions.
-- `research-programme/updates/20261107/README.md` - latest results, derivations and bounded source catalogue.
+- [December 24 status](docs/status/STATUS-2026-12-24.md) and [release checks](research-programme/updates/20261224/README.md).
+- [November 26 evidence](research-programme/updates/20261126/README.md) and [November 19 evidence](research-programme/updates/20261119/README.md).
+- [November 7 status](docs/status/STATUS-2026-11-07.md), [publication notes](docs/status/PUBLICATION-NOTES-2026-11-07.md) and [catalogue](research-programme/updates/20261107/README.md).
 - `docs/status/STATUS-2026-09-21.md` - retained September status.
 - `docs/status/PUBLICATION-NOTES-2026-09-21.md` - September scope and explicit omissions.
 - `research-programme/updates/20260921/README.md` - retained September evidence package.
