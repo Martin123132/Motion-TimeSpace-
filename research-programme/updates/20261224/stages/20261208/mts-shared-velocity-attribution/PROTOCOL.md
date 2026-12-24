@@ -1,0 +1,9 @@
+# Shared velocity or two different partners?
+
+Diagnose the frozen gravity readout for 160–192 and the preselected control 416–448. Include p16/p32, both MTS meshes and cold. Do not alter any predicted history, fit a phase, refresh a trend, change the 0.5% joint gate, or remove the earlier part of the gravity memory.
+
+Keep the parent's symmetric outer scale coefficient C=(a_forecast+a_ref)/(2 r0) for both products. At each phase point use *one and the same* forecast v and reference v in both. Split Δ(v n) into mean(n) Δv + mean(v) Δn, and Δ(3 v² Φ) into 3 mean(Φ)(v_f+v_r) Δv + 3 mean(v²) ΔΦ. Means are arithmetic means across forecast and reference. For the reference, use quintic interpolation of the saved individual fields on the original phase grid; retain a fifth/sixth bookkeeping term for the difference from the parent's interpolated weighted products. Do not assign an interpolation discrepancy to either field.
+
+Transfer each part as a signed complex source, with subtraction only at launch, then check each sum against its original product. Compare full complex magnitudes, projections onto each product and projections onto the common net outer error. Call a variable dominant in a product only if its contribution is larger in magnitude than its partner, points along rather than against that product, and this conclusion agrees for both endpoint orders of the exact product split, both grids and both meshes. Report cancellation if the partners oppose one another. This is a factor attribution, not a causal perturbation experiment.
+
+Validate the frozen outer energy/current, the prior component and joint scores, 8/4-point quadrature, half-density readout, integration by parts, cold null, exact product identities and input hashes. Keep the parent numerical closure check of 1e-7 gravity points. Record the interpolation remainder explicitly. No new cosmology or observation run.

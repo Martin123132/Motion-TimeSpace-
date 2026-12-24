@@ -1,0 +1,7 @@
+# Locked scale prescription: next 32 saved indices
+
+Primary decisions: 192–224 from entry 96 and 448–480 from entry 352. No reset, no later native input knot, and no new fit. Use the previously sealed expansion coefficients and scale formula and the same 256 phase panels per 32-index interval. Predeclare two arms only: (1) damping of both outer velocities with the original scale; (2) the same damping with the integrated scale in both mass and outer energy/current normalization. Neither the earlier best mass-only arm nor a new coefficient may be selected here.
+
+Extend the two projected forces and microscopic E,J from the original incoming preparation, applying identical force and microscopic paths to both arms. qₙ is not replaced by a later observed value or held artificially constant. Keep all other sources, clock, ruler, cold control, source meshes and gravity grids unchanged. Freeze the 1025-node scale and then all stress paths before scoring. Verify replay of the old 769-node prefix. Score each new interval separately with continuous response memory reaching back to the original entry; also replay the previous third-interval scores as controls. Do not pool the new intervals or call this untouched observational data.
+
+Score energy, current and joint substitutions as signed complex quantities before taking a magnitude. Pass only if residual plus inherited ordinary and numerical allowances stays within 0.5%; mark a miss if residual minus allowance exceeds 0.5%. Keep the 1e-7 percentage-point numerical and 0.001-point independent whole-source checks.

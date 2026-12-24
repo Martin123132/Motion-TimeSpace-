@@ -1,0 +1,10 @@
+# Fixed-event alternatives, not resets
+
+The signed prefix budget and launch slack are already scored. The actual launch Phi_plus is not the earlier wave's Phi_minus. Separate these two statements about keeping curvature fixed. No delayed target, offset, curvature reset or time fit will be put into a production evolution.
+
+On the post-switch side, with fixed ordinary state/background, define G=Phi'+H Psi (the metric rate combination in the retained momentum equation). For prescribed values P and G,
+    J=2K(G-Fq_plus),    j_h=(J-J_o_plus)/rho_plus,
+    e_h=[2U_plus-2D_o_plus P-E_o_plus-3H_plus J/K]/rho_plus.
+For P and a prescribed j_h, instead determine J=J_o_plus+rho_plus j_h and use the same energy equation. The first prescription keeps both metric quantities as specified. The second keeps the longitudinal current as specified and predicts G; it does not guarantee G continuity. This is a fixed-slice scalar test of our two constraint equations, not a proof of a nonlinear spacetime junction theorem.
+
+Freeze these candidates: (1) actual Phi_plus and the prepared current; (2) incoming instantaneous Phi_minus and the prepared current; (3) incoming Phi_minus and incoming G; (4) incoming mean Phi and mean G; (5) incoming mean Phi and prepared current. For incoming G use both the recorded momentum flux and the independently differentiated curvature plus lapse. No alteration to the matching epoch, curvature of either saved history, or tolerance. Compare predicted e,j with the earlier measured phase averages (one residual on each physical scale, and separately on the change that must be explained). Examine whether carrying the ordinary sectors at their endpoint while averaging only geometry commutes with the constraints. For diagnosis report the required metric displacement for the two proposed phase means, not just the energy score. Do not promote any option only because its absolute normalization is large. A condition that passes on the level but misses the size of the correction must be labelled as such.

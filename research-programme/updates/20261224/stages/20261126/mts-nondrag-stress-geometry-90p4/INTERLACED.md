@@ -1,0 +1,5 @@
+# Existing interlaced control, not another native run
+
+An earlier resolved original-model driving bank already contains 273 times on a 0.003125 Mpc grid, half the spacing of this stage's material-halfstep packet. Use its original (not corrected-background) heavy energy and current as a cross-run control. Freeze predictions of the value-spline control, single-entry field-equation integral and both Hermite representations at the predetermined midpoints of all 120 cells before opening those values. No offset or phase fitting. Check both epochs shared by the two runs and the 120 nonshared midpoints.
+
+Besides the absolute error in units of the reference's peak excursion, compare the complex curvature displacement x_mid−(x_left+x_right)/2, normalized by its peak on each probe. This cancels a constant offset and interval-linear run difference, but cannot remove differences in actual curvature between two native runs. Report if common-knot disagreement prevents ranking absolute values, and distinguish a midpoint shape test from a held-out physical observable. Preserve results that fail.
